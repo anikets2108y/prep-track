@@ -1,0 +1,25 @@
+{
+  "name": "PrepTrack - JEE / NEET Progress Tracker",
+  "short_name": "PrepTrack",
+  "description": "Track your JEE and NEET exam preparation with detailed syllabus tracking, visual analytics, and smart progress aggregation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#2563EB",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon-192.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["education", "productivity"]
+}
